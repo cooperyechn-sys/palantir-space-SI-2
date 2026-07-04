@@ -1,0 +1,16 @@
+interface_id,name,producer,consumer,mode,authority,payload,security,timeout_or_freshness,failure_behavior
+IF-001,TelemetryEvent,TT&C,ingestion,event,TT&C,"XTCE-aligned telemetry plus envelope",mTLS+signature,parameterized,mark_stale_no_write
+IF-002,OrbitEstimate,flight_dynamics,ontology,event_or_api,flight_dynamics,"epoch state covariance frame quality",mTLS+object_policy,parameterized,reject_frame_or_time_error
+IF-003,NetworkState,network_controller,ontology,event,network_controller,"topology links beams capacity status",mTLS+service_identity,parameterized,downgrade_planning
+IF-004,DemandAPI,service_system,ontology,api,service_system,"demand SLA priority deadline",mTLS+user_policy,transactional,retain_last_version
+IF-005,TaskAPI,mission_system,ontology,api,mission_system,"task AOI quality deadline policy",mTLS+user_policy,transactional,version_conflict
+IF-006,PlanCandidate,optimizer,workflow,event,optimizer,"objective constraints solution validity",signed_artifact,scenario_bound,never_execute_directly
+IF-007,SimulationResult,simulation_service,workflow,api,simulation_service,"model version inputs outputs uncertainty",signed_artifact,scenario_bound,block_approval
+IF-008,PolicyDecision,policy_engine,workflow,api,policy_authority,"allow deny obligations policy_version",mTLS+signed_log,synchronous,fail_closed
+IF-009,ApprovalDecision,human_workflow,action_gateway,event,designated_role,"decision actor basis conditions",strong_auth+signature,validity_window,fail_closed
+IF-010,CommandRequest,action_gateway,professional_system,api,planning_authority,"intent target parameters references",mTLS+dual_signature,parameterized,retry_idempotently
+IF-011,CommandReceipt,professional_system,evidence_store,event,professional_system,"accepted execution status result telemetry_ref",signature,parameterized,unknown_then_reconcile
+IF-012,OnboardPackage,release_service,edge_and_onboard,file,release_authority,"binary model policy SBOM envelope",offline_signature,contact_window,reject_and_quarantine
+IF-013,ConjunctionEvent,orbital_safety,ontology,event,orbital_safety,"CDM refs TCA Pc covariance trend",mTLS+data_label,parameterized,monitor_only
+IF-014,DataProduct,processing_chain,delivery_service,event,processing_chain,"product quality lineage location delivery",mTLS+object_policy,deadline_bound,reprocess_or_escalate
+IF-015,AuditExport,evidence_store,independent_archive,batch,evidence_authority,"events traces approvals commands receipts hashes",signature+encryption,periodic,alert_and_retry

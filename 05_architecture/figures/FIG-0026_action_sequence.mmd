@@ -1,0 +1,20 @@
+sequenceDiagram
+  participant U as 操作员/Agent
+  participant W as 工作流
+  participant S as 仿真服务
+  participant P as 策略引擎
+  participant G as 行动网关
+  participant X as 专业系统
+  participant E as 证据库
+  U->>W: 提交候选计划
+  W->>S: 验证目标、约束和影响
+  S-->>W: 签名仿真结果
+  W->>P: 请求策略决策
+  P-->>W: allow/deny + obligations
+  W->>U: 需要时人工审批
+  W->>G: 已批准指令请求
+  G->>X: 幂等意图请求
+  X-->>G: 接受/拒绝
+  X-->>E: 执行状态与遥测引用
+  G-->>W: 回执/unknown
+  Note over U,E: 来源：SRC-0049、SRC-0077、SRC-0084；研究设计 CLM-0092、CLM-0107

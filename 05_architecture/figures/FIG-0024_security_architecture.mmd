@@ -1,0 +1,14 @@
+flowchart LR
+  SUB["主体<br/>人/服务/Agent/设备"]
+  ID["身份与姿态"]
+  PDP["策略决策<br/>对象+动作+环境"]
+  PEP["执行点<br/>API/工具/行动网关"]
+  RES["资源<br/>数据/模型/对象/动作"]
+  LOG["不可篡改证据<br/>策略版本+理由+结果"]
+  SUB --> ID --> PDP --> PEP --> RES
+  PDP --> LOG
+  PEP --> LOG
+  SUP["供应链<br/>签名+SBOM+来源"]
+  SUP --> PEP
+  NOTE["来源：SRC-0077至0079、SRC-0080/0081/0084/0085；<br/>研究设计 CLM-0103/0104/0107/0108"]
+  LOG --> NOTE

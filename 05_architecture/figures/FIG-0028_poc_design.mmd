@@ -1,0 +1,14 @@
+flowchart LR
+  BASE["基线<br/>现有遥感任务流程"]
+  SIM["模拟/脱敏数据<br/>订单、轨道、天气、资源、故障"]
+  TWIN["只读状态与领域模型"]
+  OPT["候选计划与解释"]
+  FAIL["故障注入<br/>过期/冲突/断链/注入"]
+  APPROVE["策略与人工批准"]
+  STUB["专业系统仿真桩<br/>无真实飞行写权"]
+  SCORE["价值+安全+韧性+退出验收"]
+  BASE --> SIM --> TWIN --> OPT --> APPROVE --> STUB --> SCORE
+  FAIL --> TWIN
+  FAIL --> OPT
+  NOTE["来源：SRC-0075/0077/0079、SRC-0081至0085；<br/>研究设计 CLM-0110；验收 POC-001至012"]
+  SCORE --> NOTE

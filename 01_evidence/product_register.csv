@@ -1,0 +1,24 @@
+product_id,product_or_route,layer,comparison_role,delivery_model,semantic_model,action_loop,edge_or_disconnected,china_fit,primary_source_ids,assessment_status,notes
+PRD-0001,Palantir Foundry+AIP+Apollo,enterprise_decision_platform,reference,commercial_platform,strong,strong,strong,low,"SRC-0004;SRC-0005;SRC-0010;SRC-0015",assessed,Reference architecture rather than procurement recommendation
+PRD-0002,C3 Agentic AI Platform,enterprise_decision_platform,direct_competitor,commercial_platform,strong,strong,medium,low,SRC-0031,assessed,Closest model-driven application platform in public documentation
+PRD-0003,Dataiku DSS 14,data_ai_platform,partial_substitute,commercial_platform,medium,medium,medium,low,SRC-0032,assessed,Strong AI lifecycle and governance but not a mission C2 system
+PRD-0004,SAS Viya,analytics_decisioning,partial_substitute,commercial_platform,weak,medium,medium,low,SRC-0033,assessed,Strong analytics and decisioning heritage; ontology gap
+PRD-0005,Databricks+Unity Catalog,lakehouse_ai,partial_substitute,cloud_data_platform,medium,weak,weak,low,SRC-0034,assessed,Strong governed data and AI foundation; action apps require construction
+PRD-0006,Snowflake Horizon+Cortex,lakehouse_ai,partial_substitute,cloud_data_platform,medium,medium,weak,low,"SRC-0035;SRC-0036",assessed,Semantic and agent features are growing but operational control remains external
+PRD-0007,Microsoft Fabric+Foundry+Purview+Power Platform,cloud_composition,composable_substitute,cloud_suite,medium,strong,medium,low,"SRC-0037;SRC-0038",assessed,Broad coverage through several services with integration and sovereign cloud constraints
+PRD-0008,AWS data+Bedrock+IoT TwinMaker,cloud_composition,composable_substitute,cloud_suite,medium,medium,medium,low,"SRC-0062;SRC-0064",assessed,Component breadth high; architecture and lifecycle ownership remain with integrator
+PRD-0009,IBM watsonx+Maximo,industrial_ai,partial_substitute,commercial_suite,medium,medium,medium,low,"SRC-0039;SRC-0065",assessed,Governance and asset operations strengths; requires integration
+PRD-0010,Siemens Xcelerator,industrial_digital_twin,complement,industrial_suite,strong,medium,strong,medium,SRC-0040,assessed,Engineering and OT digital thread complement rather than universal data platform
+PRD-0011,SAP Datasphere+BTP,enterprise_semantics,partial_substitute,enterprise_suite,strong,medium,weak,medium,SRC-0041,assessed,Strong business semantics around SAP estate; limited mission autonomy
+PRD-0012,Anduril Lattice,mission_c2,direct_adjacent,mission_platform,strong,strong,strong,low,SRC-0042,assessed,Closer at sensor-decision-effector loop but defense-specific and opaque
+PRD-0013,Scale Donovan,mission_ai,direct_adjacent,mission_platform,medium,strong,strong,low,SRC-0043,assessed,Strong mission agents evaluation and isolated deployment; data platform breadth unclear
+PRD-0014,Huawei DataArts+ModelArts,china_data_ai,composable_substitute,domestic_cloud_suite,medium,medium,strong,high,"SRC-0044;SRC-0045",assessed,Domestic data and AI base; ontology and action layer require self-development
+PRD-0015,Alibaba DataWorks+PAI,china_data_ai,composable_substitute,domestic_cloud_suite,medium,medium,medium,high,SRC-0046,assessed,Data lifecycle broad; private high-security deployment must be contractually verified
+PRD-0016,Tencent WeData+TI,china_data_ai,composable_substitute,domestic_cloud_suite,weak,medium,strong,high,SRC-0047,assessed,Private and dedicated deployment claimed; integrated semantic layer not evidenced
+PRD-0017,GMV Hifly,satellite_mission_control,complement,satellite_cots,strong,strong,strong,low,SRC-0048,assessed,Flight operations authority should remain in specialized control system
+PRD-0018,Peraton OS COMET,satellite_mission_control,complement,satellite_cots,strong,strong,strong,low,SRC-0049,assessed,TT&C guardrails approvals and audit complement decision layer
+PRD-0019,Kratos OpenSpace,software_defined_ground,complement,satellite_cots,medium,strong,strong,low,"SRC-0050;SRC-0063",assessed,Ground network VNF orchestration rather than enterprise ontology
+PRD-0020,AWS Ground Station,ground_station_service,component,managed_service,weak,medium,weak,low,SRC-0051,assessed,Contact and cloud ingestion component not sovereign mission platform
+PRD-0021,Aalyria Spacetime,network_orchestration,complement,network_platform,strong,strong,strong,low,SRC-0052,assessed,Relevant to multi-domain topology and resource orchestration
+PRD-0022,Open-source integrated stack,custom_platform,self_build,open_source,strong,strong,strong,high,,assessed,Maximum control but highest architecture integration verification and lifecycle burden
+PRD-0023,Google BigQuery+Vertex AI,cloud_composition,composable_substitute,cloud_suite,medium,medium,weak,low,"SRC-0066;SRC-0067",assessed,Governed data and managed agents but operational action and disconnected deployment require construction

@@ -1,0 +1,23 @@
+flowchart TB
+  USERS["客户/任务方<br/>通信需求｜遥感订单｜计算任务"]
+  GOV["监管与治理<br/>频谱｜安全｜数据｜任务规则"]
+  PLATFORM["星座综合决策层<br/>统一对象｜状态｜仿真优化｜审批｜审计"]
+  TTC["测运控/飞行动力学<br/>飞行状态与指令权威"]
+  NET["网络与地面系统<br/>波束｜链路｜网关｜RF"]
+  PAY["载荷与处理系统<br/>采集｜处理｜产品交付"]
+  EDGE["地面边缘<br/>联系期缓存｜协议适配｜本地降级"]
+  SPACE["星座<br/>卫星｜载荷｜星间链路｜星上计算"]
+  USERS --> PLATFORM
+  GOV --> PLATFORM
+  PLATFORM -->|"意图/计划/审批请求"| TTC
+  PLATFORM --> NET
+  PLATFORM --> PAY
+  TTC -->|"状态/回执"| PLATFORM
+  NET -->|"拓扑/容量/执行状态"| PLATFORM
+  PAY -->|"任务/产品状态"| PLATFORM
+  TTC --> EDGE
+  NET --> EDGE
+  PAY --> EDGE
+  EDGE <--> SPACE
+  NOTE["来源：SRC-0048至SRC-0052、SRC-0068至SRC-0078；<br/>研究边界：CLM-0090至CLM-0092；访问日期：2026-07-03"]
+  SPACE --> NOTE

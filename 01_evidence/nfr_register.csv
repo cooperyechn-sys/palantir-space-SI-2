@@ -1,0 +1,16 @@
+nfr_id,category,requirement,parameter,verification,gate
+NFR-001,availability,No single platform failure shall disable basic TT&C,independent_control_plane,chaos_test,architecture
+NFR-002,freshness,Every decision input has explicit validity,freshness_by_object_type,stale_injection,functional
+NFR-003,latency,Decision latency budget decomposed by stage,p95_p99_by_scenario,load_test,performance
+NFR-004,throughput,Event ingestion handles peak plus margin,events_per_second_and_burst,replay_benchmark,performance
+NFR-005,recovery,Defined RTO and RPO per plane,rto_rpo_by_plane,disaster_recovery,resilience
+NFR-006,consistency,Command and approval evidence is append-only,no_history_rewrite,audit_test,safety
+NFR-007,security,Every action is identity and context authorized,zero_implicit_trust,penetration_test,security
+NFR-008,isolation,Cross-domain transfer is explicit and logged,domain_flow_matrix,cross_domain_test,security
+NFR-009,supply_chain,All releases signed and include SBOM,100_percent_release_coverage,artifact_audit,release
+NFR-010,explainability,High-impact recommendation exposes data model constraints and alternatives,explanation_completeness,scenario_review,governance
+NFR-011,rollback,Every writable release and policy has tested rollback,rollback_success_rate,rollback_drill,release
+NFR-012,observability,Trace IDs correlate data plan approval command and receipt,end_to_end_trace_coverage,trace_audit,operations
+NFR-013,portability,Data ontology policies models and logs export in documented formats,export_completeness,restore_on_clean_stack,exit
+NFR-014,maintainability,Adapter and ontology changes have automated compatibility tests,compatibility_coverage,ci_test,engineering
+NFR-015,cost,Unit cost tracked by scenario and object volume,cost_per_task_event_and_asset,cost_reconciliation,economic

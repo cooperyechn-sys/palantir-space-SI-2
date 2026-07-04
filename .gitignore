@@ -1,0 +1,6 @@
+# No large media to skip for this project
+# Keeping .gitignore for forward compatibility
+
+# OS files
+Thumbs.db
+.DS_Store

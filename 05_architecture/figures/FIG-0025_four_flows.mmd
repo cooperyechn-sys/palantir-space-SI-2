@@ -1,0 +1,12 @@
+flowchart TB
+  DATA["数据流<br/>源→校验→状态→本体"]
+  CONTROL["控制流<br/>策略→审批→许可"]
+  COMMAND["指令流<br/>请求→专业校验→执行→回执"]
+  AUDIT["审计流<br/>数据/模型/人/命令证据"]
+  DATA --> CONTROL --> COMMAND
+  DATA --> AUDIT
+  CONTROL --> AUDIT
+  COMMAND --> AUDIT
+  AUDIT -->|"复盘/改进，不改写历史"| DATA
+  NOTE["来源：SRC-0005/0010、SRC-0068至0077、SRC-0083/0084；<br/>研究设计 CLM-0091/0092/0106/0107"]
+  AUDIT --> NOTE

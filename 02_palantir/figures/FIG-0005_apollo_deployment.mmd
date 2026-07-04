@@ -1,0 +1,17 @@
+flowchart LR
+    DEV["代码与产品发布"] --> CH["Release Channels / 晋级策略"]
+    CH --> HUB["Apollo Hub：期望状态、约束、审批"]
+    HUB --> PLAN["Plan：安装、升级、配置、密钥、卸载"]
+    PLAN --> C{"约束全部通过?"}
+    C -->|否| HOLD["阻断 / 等待 / 人工处理"]
+    C -->|是| S1["云环境 Spoke"]
+    C -->|是| S2["私有云/本地 Spoke"]
+    C -->|是| S3["断连/边缘 Spoke"]
+    S1 --> STATE["健康与实际状态"]
+    S2 --> STATE
+    S3 --> STATE
+    STATE --> HUB
+    STATE --> R{"达到健康阈值?"}
+    R -->|是| CH
+    R -->|否| RB["召回 / 回滚 Plan"]
+

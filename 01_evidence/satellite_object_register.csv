@@ -1,0 +1,21 @@
+object_id,object_name,category,authoritative_system,key_state,primary_time_scale,write_authority,notes
+SATOBJ-001,Satellite,asset,TT&C,"mode;health;orbit;energy;thermal;software_config",seconds_to_days,TT&C,Integrated layer holds a governed twin not flight truth
+SATOBJ-002,Payload,asset,payload_control,"mode;availability;calibration;product_state",seconds_to_days,payload_control,
+SATOBJ-003,OrbitState,estimated_state,flight_dynamics,"epoch;state_vector;covariance;frame;quality",minutes_to_hours,flight_dynamics,Versioned estimate with uncertainty
+SATOBJ-004,Beam,network_resource,radio_network_controller,"footprint;frequency;power;capacity;policy",milliseconds_to_minutes,radio_network_controller,
+SATOBJ-005,Link,network_resource,network_controller,"endpoints;window;rate;latency;margin;status",milliseconds_to_minutes,network_controller,
+SATOBJ-006,GroundStation,ground_resource,ground_network_management,"antenna;RF_chain;availability;contact_schedule",seconds_to_days,ground_network_management,
+SATOBJ-007,ComputeNode,compute_resource,onboard_or_ground_orchestrator,"cpu;accelerator;memory;storage;energy;thermal;trust",seconds_to_hours,local_orchestrator,
+SATOBJ-008,CommunicationDemand,demand,service_management,"SLA;priority;location;volume;deadline",minutes_to_days,service_management,
+SATOBJ-009,RemoteSensingTask,demand,mission_management,"AOI;sensor;quality;deadline;delivery_policy",minutes_to_days,mission_management,
+SATOBJ-010,ComputeTask,demand,compute_orchestration,"package;inputs;resource_envelope;deadline;fallback",seconds_to_days,compute_orchestration,
+SATOBJ-011,ResourcePlan,plan,integrated_decision_platform,"scope;version;objective;constraints;validity",minutes_to_days,planning_authority,Must be approved before write-back
+SATOBJ-012,Alert,event,source_system,"type;severity;source_time;quality;status",milliseconds_to_days,source_system,
+SATOBJ-013,ConjunctionEvent,risk,flight_dynamics_or_safety,"CDMs;TCA;Pc;miss_distance;covariance;trend",hours_to_days,orbital_safety,CDM is input not final decision
+SATOBJ-014,ManeuverOption,proposal,flight_dynamics,"delta_v;execution_window;residual_risk;mission_impact",hours_to_days,flight_dynamics,Generated only by validated astrodynamics
+SATOBJ-015,Policy,governance,policy_authority,"scope;rule;version;effective_time;exception",days_to_years,policy_authority,
+SATOBJ-016,Approval,governance,designated_human_role,"decision;actor;basis;time;conditions",seconds_to_days,designated_human_role,
+SATOBJ-017,CommandRequest,action_request,integrated_decision_platform,"intent;target;parameters;plan_ref;approval_ref",seconds_to_hours,planning_authority,Not a flight command
+SATOBJ-018,FlightCommand,action,TT&C,"encoded_command;sequence;checks;uplink_status",milliseconds_to_hours,TT&C,Only TT&C may create or transmit
+SATOBJ-019,ExecutionReceipt,evidence,executing_system,"accepted;started;completed;result;telemetry_ref",seconds_to_days,executing_system,Append-only evidence
+SATOBJ-020,DataProduct,output,processing_chain,"level;quality;lineage;location;delivery_status",minutes_to_days,processing_chain,

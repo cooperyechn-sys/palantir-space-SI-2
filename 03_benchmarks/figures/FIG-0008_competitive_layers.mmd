@@ -1,0 +1,18 @@
+flowchart TB
+  P["参考范式：Palantir<br/>数据—语义—AI—工作流—行动"]
+  D["直接/近邻竞争<br/>C3 AI｜Anduril Lattice｜Scale Donovan"]
+  L["数据与AI局部替代<br/>Databricks｜Snowflake｜Dataiku｜SAS"]
+  C["云组合替代<br/>Microsoft｜AWS｜Google Cloud｜IBM"]
+  I["工业语义互补<br/>Siemens Xcelerator｜SAP"]
+  CN["国产组合底座<br/>华为｜阿里云｜腾讯云"]
+  S["卫星专业系统<br/>Hifly｜OS/COMET｜OpenSpace｜Spacetime"]
+  O["自主集成<br/>开源组件 + 自研卫星语义/决策层"]
+  P --- D
+  P --- L
+  P --- C
+  P --- I
+  P --- CN
+  P --- S
+  P --- O
+  X["来源：SRC-0031至SRC-0052、SRC-0065至SRC-0067；<br/>分类为研究判断 CLM-0053至CLM-0062；访问日期：2026-07-03"]
+  O --> X

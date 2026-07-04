@@ -1,0 +1,22 @@
+flowchart TB
+    U["业务用户 / 分析师 / 工程师 / 指挥人员"]
+    G["Gotham 与行业任务应用"]
+    A["AIP：模型、Agent、Evals、自动化"]
+    F["Foundry：数据、逻辑、Ontology、应用、工作流"]
+    O["Ontology：对象、关系、函数、行动、安全"]
+    M["MMDP：多模态数据 / 批流计算 / 外部引擎"]
+    R["Rubix：加固 Kubernetes 运行底座"]
+    P["Apollo：版本、配置、计划、升级、回滚、审批"]
+    E["云 / 私有云 / 本地 / 断连与边缘环境"]
+
+    U --> G
+    U --> A
+    U --> F
+    G --> O
+    A --> O
+    F --> O
+    O --> M
+    M --> R
+    P --> R
+    R --> E
+

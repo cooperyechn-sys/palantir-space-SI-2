@@ -1,0 +1,13 @@
+flowchart LR
+  OBS["源观测<br/>event time+source"]
+  EST["估计状态<br/>算法+版本+不确定度"]
+  PLAN["候选计划<br/>目标+约束+有效期"]
+  DEC["决策/审批<br/>人+依据+条件"]
+  REQ["指令请求<br/>意图+引用"]
+  CMD["专业指令<br/>编码+校验"]
+  REC["执行回执<br/>结果+遥测证据"]
+  REVIEW["效果复盘<br/>指标+异常"]
+  OBS --> EST --> PLAN --> DEC --> REQ --> CMD --> REC --> REVIEW
+  REVIEW --> OBS
+  NOTE["来源：SRC-0068至SRC-0073、SRC-0077；<br/>研究推断 CLM-0091/0092/0097；访问日期：2026-07-03"]
+  REVIEW --> NOTE

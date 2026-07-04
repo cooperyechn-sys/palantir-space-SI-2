@@ -1,0 +1,5 @@
+scenario_id,scenario_name,trigger,decision_horizon,authoritative_execution,ai_role,automation_ceiling,primary_claim_ids
+SATSCN-001,通信容量与星地星间资源协同,"demand change;link degradation;service event",milliseconds_to_hours,radio_and_network_controllers,"forecast;optimization assistance;explanation",bounded_policy_actions,"CLM-0079;CLM-0093"
+SATSCN-002,遥感任务规划处理与交付,"new task;weather update;asset change",minutes_to_days,mission_payload_and_processing_systems,"cloud/event detection;ranking;summary",validated tasking and preprocessing,"CLM-0086;CLM-0094"
+SATSCN-003,星上计算任务编排与地面卸载,"compute request;resource change;contact window",seconds_to_days,onboard_local_orchestrator,"classification;resource prediction;operator assistance",signed sandboxed_packages_only,"CLM-0086;CLM-0095"
+SATSCN-004,碰撞预警机动仿真审批执行,"new CDM;ephemeris update;risk threshold",hours_to_days,flight_dynamics_TT&C_and_human_authority,"triage;quality alert;summary",no_autonomous_maneuver_approval,"CLM-0082;CLM-0084;CLM-0085;CLM-0096"

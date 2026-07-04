@@ -1,0 +1,14 @@
+stateDiagram-v2
+  [*] --> Normal
+  Normal --> Degraded: 延迟/质量下降
+  Degraded --> Disconnected: 链路中断
+  Disconnected --> Reconciling: 恢复连接
+  Reconciling --> Normal: 事实与计划对账完成
+  Reconciling --> Degraded: 冲突未解决
+  Degraded --> SafeStop: 权威/安全证据缺失
+  Disconnected --> SafeStop: 本地策略过期
+  SafeStop --> Reconciling: 授权恢复
+  note right of Disconnected
+    仅执行未过期预批准策略
+    来源：SRC-0016/0017、SRC-0077
+  end note
